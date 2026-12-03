@@ -1,19 +1,37 @@
-# registeryourart.com
+# RYA · Register Your Art
 
-Website of **RYA (Register Your Art)**: condition reports for artworks, on the iPhone. *Know how it arrived. Prove how it left.*
+**Condition reports for artworks, on the iPhone.**
+*Know how it arrived. Prove how it left.*
 
-**Alpha.** RYA is in daily use and testing at Kunstinstituut Melly, Rotterdam. Beta testing spots for other museums open soon. Contact: hello@registeryourart.com.
+→ [registeryourart.com](https://registeryourart.com)
 
-## This repository
-One self-contained page, `index.html` (only external resource: the Archivo font from Google Fonts), published to GitHub Pages by `.github/workflows/pages.yml` on every push to `main`.
+---
 
-## Setup (once)
-1. **Pages:** Settings → Pages → Source: **GitHub Actions**. Run *Publish website* once (Actions tab).
-2. **Domain:** Settings → Pages → Custom domain: `registeryourart.com`; tick **Enforce HTTPS** when offered. `CNAME` holds the same name.
-3. **DNS at the registrar:** `A` records for `registeryourart.com` → `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`; `CNAME` for `www` → `<account>.github.io`.
-4. **Email:** `hello@registeryourart.com` forwards to an inbox through ImprovMX (MX and SPF records at the registrar).
+Every loaned artwork needs a condition report when it arrives and again when it leaves. That usually means printed forms, a separate camera, and long evenings matching photos to the right work. RYA brings all of it onto the phone the team already carries.
+
+## How it works
+
+1. **Scan** the QR label on a crate, and the work opens on the iPhone.
+2. **Photograph** the work, and circle, point to or draw on any damage. Every mark gets a number, a standard term, a location and a note.
+3. **Sign**: the team, the courier and the lender sign on the screen. The report locks, and one tap makes the PDF on the museum's own letterhead.
+4. **Compare** at departure. The inbound photos come back to retake, and every finding is marked unchanged, changed or not checked.
+
+Photos, reports and PDFs go straight into the museum's own Google Drive, readable without the app. In a depot without signal, RYA keeps working and syncs once it is back online.
+
+## Made for the gallery floor
+
+- Multi-part works, shared crates and packing photos for each unpacking step
+- Incident reports, with a slider to compare arrival and departure
+- Amendments that keep the signed PDF and record who changed what, and when
+- Presence: see who is working on which work, right now
+- A laptop layout for the office, and larger text for reading on the floor
+
+## Where it stands
+
+RYA is in **alpha**. It is in daily use and testing at **Kunstinstituut Melly** in Rotterdam, where it carried *You will find us in the best places*, a survey exhibition of Moshekwa Langa: 254 works, 29 crates and many lenders.
+
+**Beta testing spots for other museums open soon.** Write to [hello@registeryourart.com](mailto:hello@registeryourart.com) to hear first.
+
+---
 
 Designed and built by [Jeroen Lavèn](https://visuology.nl), developed with Kunstinstituut Melly.
-
-## Visitor statistics
-GoatCounter (no cookies, no personal data, so no cookie banner needed): https://registeryourart.goatcounter.com. Clicks on the main buttons are counted as events (`mail-hero`, `mail-demo`, `mail-float`, `mail-footer`, `nav-beta-list`, `copy-email`, `see-the-app`, `visuology`).
