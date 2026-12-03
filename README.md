@@ -14,3 +14,6 @@ One self-contained page, `index.html` (only external resource: the Archivo font 
 4. **Email:** `hello@registeryourart.com` forwards to an inbox through ImprovMX (MX and SPF records at the registrar).
 
 Designed and built by [Jeroen Lavèn](https://visuology.nl), developed with Kunstinstituut Melly.
+
+## Visitor statistics
+GoatCounter (no cookies, no personal data, so no cookie banner needed): https://registeryourart.goatcounter.com. Clicks on the main buttons are counted as events (`mail-hero`, `mail-demo`, `mail-float`, `mail-footer`, `nav-beta-list`, `copy-email`, `see-the-app`, `visuology`).

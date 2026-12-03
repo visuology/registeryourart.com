@@ -470,7 +470,7 @@ footer{padding-block:28px 32px;border-top:1px solid var(--ink);margin-top:clamp(
           <li class="opt"><a href="#app">See it</a></li>
           <li class="opt"><a href="#why">Why</a></li>
           <li class="opt"><a href="#features">Features</a></li>
-          <li><a href="#demo">Join the beta list</a></li>
+          <li><a href="#demo" data-goatcounter-click="nav-beta-list">Join the beta list</a></li>
         </ul>
       </nav>
     </div>
@@ -494,8 +494,8 @@ footer{padding-block:28px 32px;border-top:1px solid var(--ink);margin-top:clamp(
       </div>
       <div>
         <div class="ctas">
-          <a class="btn btn-p" data-mail href="mailto:hello@registeryourart.com?subject=RYA%20beta%20list">Join the beta list</a>
-          <a class="btn btn-s" href="#app">See the app</a>
+          <a class="btn btn-p" data-mail data-goatcounter-click="mail-hero" href="mailto:hello@registeryourart.com?subject=RYA%20beta%20list">Join the beta list</a>
+          <a class="btn btn-s" href="#app" data-goatcounter-click="see-the-app">See the app</a>
         </div>
         <p class="mailline lbl muted">Or email <span class="addr" data-email>hello@registeryourart.com</span></p>
       </div>
@@ -903,7 +903,7 @@ footer{padding-block:28px 32px;border-top:1px solid var(--ink);margin-top:clamp(
     <div class="close-grid">
       <h2 id="demo-title" class="h">See it with<br><span class="tw">your own <span class="typed" data-to="eyes.">works.</span><span class="caret" aria-hidden="true"></span></span></h2>
       <div>
-        <div class="ctas"><a class="btn btn-p btn-xl" data-mail href="mailto:hello@registeryourart.com?subject=RYA%20beta%20list">Join the beta list</a><button class="btn btn-s btn-xl" type="button" data-copy>Copy email</button></div>
+        <div class="ctas"><a class="btn btn-p btn-xl" data-mail data-goatcounter-click="mail-demo" href="mailto:hello@registeryourart.com?subject=RYA%20beta%20list">Join the beta list</a><button class="btn btn-s btn-xl" type="button" data-copy data-goatcounter-click="copy-email">Copy email</button></div>
         <p class="mailline lbl muted">Email <span class="addr" data-email>hello@registeryourart.com</span></p>
         <p class="alpha-note muted">RYA is in alpha. Kunstinstituut Melly uses it every day, and we improve it as we go. Beta testing spots for other museums open soon. Email us and we will let you know first.</p>
       </div>
@@ -913,13 +913,13 @@ footer{padding-block:28px 32px;border-top:1px solid var(--ink);margin-top:clamp(
 
 </main>
 
-<a class="btn btn-p floatcta" data-mail href="mailto:hello@registeryourart.com?subject=RYA%20beta%20list">Join the beta list</a>
+<a class="btn btn-p floatcta" data-mail data-goatcounter-click="mail-float" href="mailto:hello@registeryourart.com?subject=RYA%20beta%20list">Join the beta list</a>
 
 <footer>
   <div class="wrap">
     <div class="foot-grid lbl">
       <span><span class="pn"></span> · Register Your Art<br><span class="muted"><span class="t-long">Condition reports for museums, art spaces &amp; collections</span><span class="t-short">Condition reports for art collections</span></span></span>
-      <span class="c2">Designed and built by <a href="https://visuology.nl" data-designer>Jeroen Lavèn</a><br><a class="muted" data-email data-mail href="mailto:hello@registeryourart.com">hello@registeryourart.com</a></span>
+      <span class="c2">Designed and built by <a href="https://visuology.nl" data-designer data-goatcounter-click="visuology">Jeroen Lavèn</a><br><a class="muted" data-email data-mail data-goatcounter-click="mail-footer" href="mailto:hello@registeryourart.com">hello@registeryourart.com</a></span>
       <span class="c3"><span class="muted">Alpha · developed with <span data-partner>Kunstinstituut Melly</span></span><br><span class="muted">© <span data-year>2026</span></span></span>
     </div>
   </div>
@@ -1041,5 +1041,7 @@ const SITE_CONFIG = {
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(req);
 })();
 </script>
+<!-- Visitor statistics: GoatCounter, no cookies, no personal data. Dashboard: https://registeryourart.goatcounter.com -->
+<script data-goatcounter="https://registeryourart.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>
