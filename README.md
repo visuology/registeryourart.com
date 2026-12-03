@@ -12,7 +12,7 @@ Every loaned artwork needs a condition report when it arrives and again when it 
 ## How it works
 
 1. **Scan** the QR label on a crate, and the work opens on the iPhone.
-2. **Photograph** the work, and circle, point to or draw on any damage. Every mark gets a number, a standard term, a location and a note.
+2. **Photograph** the work, and mark any damage with a circle, an arrow or a drawing. Every mark gets a number, a standard term, a location and a note.
 3. **Sign**: the team, the courier and the lender sign on the screen. The report locks, and one tap makes the PDF on the museum's own letterhead.
 4. **Compare** at departure. The inbound photos come back to retake, and every finding is marked unchanged, changed or not checked.
 
