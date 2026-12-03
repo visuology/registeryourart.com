@@ -445,10 +445,20 @@ footer{padding-block:28px 32px;border-top:1px solid var(--ink);margin-top:clamp(
   .inkrule{transform:none!important}
   .step{transition:none}
 }
+/* Phones: one line per label, no stray single words */
+.t-short{display:none} .m-br{display:none}
+@media (max-width:640px){
+  .t-long{display:none} .t-short{display:inline}
+  .alpha-bar .wrap{flex-wrap:nowrap;gap:12px} .alpha-bar .wrap > *{white-space:nowrap}
+  .secbar{grid-template-columns:minmax(0,1fr) auto} .secbar .c2{display:none} .secbar > *{white-space:nowrap}
+  figcaption{flex-direction:column;gap:3px}
+  .m-br{display:inline} .hero h1{font-size:clamp(46px,15.5vw,76px)}
+  .foot-grid > span{text-wrap:balance}
+}
 </style>
 </head>
 <body>
-<div class="alpha-bar lbl" role="note"><div class="wrap"><span class="alpha-tag">Alpha</span><span><span class="dotl" aria-hidden="true"></span>In daily use and testing at Kunstinstituut Melly, Rotterdam</span><span class="muted-inv">Beta testing spots for other museums open soon</span></div></div>
+<div class="alpha-bar lbl" role="note"><div class="wrap"><span class="alpha-tag">Alpha</span><span><span class="dotl" aria-hidden="true"></span><span class="t-long">In daily use and testing at Kunstinstituut Melly, Rotterdam</span><span class="t-short">In daily use at Kunstinstituut Melly</span></span><span class="muted-inv">Beta testing spots for other museums open soon</span></div></div>
 <header class="site-head">
   <div class="wrap">
     <div class="bar">
@@ -473,9 +483,9 @@ footer{padding-block:28px 32px;border-top:1px solid var(--ink);margin-top:clamp(
 <section class="hero" aria-labelledby="hero-title">
   <div class="wrap">
     <div class="hero-head">
-      <p class="lbl eyebrow">Alpha · Condition reports for artworks, on the iPhone</p>
+      <p class="lbl eyebrow"><span class="t-long">Alpha · Condition reports for artworks, on the iPhone</span><span class="t-short">Alpha · Condition reports on the iPhone</span></p>
       <!-- ▼ HEADLINE — change here -->
-      <h1 id="hero-title"><span class="hl drift" data-speed="0.12">Know how it arrived.</span> <span class="hl hl2 drift" data-speed="0.22">Prove how it left.</span></h1>
+      <h1 id="hero-title"><span class="hl drift" data-speed="0.12">Know how <br class="m-br">it arrived.</span> <span class="hl hl2 drift" data-speed="0.22">Prove how <br class="m-br">it left.</span></h1>
     </div>
     <div class="hero-grid">
       <div>
@@ -667,7 +677,7 @@ footer{padding-block:28px 32px;border-top:1px solid var(--ink);margin-top:clamp(
           <text class="t-mut" x="20" y="1056">folders per work · data sheet · daily backup</text>
         </svg>
       </div>
-      <figcaption class="lbl"><span>Fig. 1 · What it does</span><span class="muted">One crate, one phone, your Drive, a signed PDF</span></figcaption>
+      <figcaption class="lbl"><span>Fig. 1 · What it does</span><span class="muted"><span class="t-long">One crate, one phone, your Drive, a signed PDF</span><span class="t-short">Crate, phone, Drive, signed PDF</span></span></figcaption>
     </figure>
   </div>
 </section>
@@ -907,7 +917,7 @@ footer{padding-block:28px 32px;border-top:1px solid var(--ink);margin-top:clamp(
 <footer>
   <div class="wrap">
     <div class="foot-grid lbl">
-      <span><span class="pn"></span> · Register Your Art<br><span class="muted">Condition reports for museums, art spaces &amp; collections</span></span>
+      <span><span class="pn"></span> · Register Your Art<br><span class="muted"><span class="t-long">Condition reports for museums, art spaces &amp; collections</span><span class="t-short">Condition reports for art collections</span></span></span>
       <span class="c2">Designed and built by <a href="https://visuology.nl" data-designer>Jeroen Lavèn</a><br><a class="muted" data-email data-mail href="mailto:hello@registeryourart.com">hello@registeryourart.com</a></span>
       <span class="c3"><span class="muted">Alpha · developed with <span data-partner>Kunstinstituut Melly</span></span><br><span class="muted">© <span data-year>2026</span></span></span>
     </div>
